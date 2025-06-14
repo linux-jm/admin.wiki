@@ -1,4 +1,6 @@
 Welcome to the admin wiki!
 
-[[weblate]]
+
+- [[weblate_usage]]
+- [[weblate_commit_message]]
 
