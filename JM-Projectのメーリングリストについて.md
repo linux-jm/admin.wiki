@@ -14,6 +14,7 @@ JM Project に関する議論のため、メーリングリストを用意して
 - 画面が遷移し、加入を確認するメールが送信されます。
 - `Project Mailing List Confirmation Required` という件名のメールの `Confirm  Your Subscription` のリンクにアクセスします。
 - `Confirmation Complete` と書かれたページが表示されれば、加入完了です。
+- `Welcome to the "Linuxjm-discuss" mailing list` という件名のメールが送信されます。
 
 ![image](https://github.com/user-attachments/assets/68a951b0-4f0e-4ebe-a27b-68ffa733b67c)
 
